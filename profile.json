@@ -1,0 +1,117 @@
+{
+  "name": "Ahmed Abd Elbary",
+  "role": "Senior / Lead Software Engineer",
+  "focus": [
+    "Enterprise .NET distributed systems",
+    "2D/3D CAD & BIM cloud platforms",
+    "Enterprise AI / RAG systems"
+  ],
+  "linkedin": {
+    "label": "Connect on LinkedIn",
+    "url": "https://www.linkedin.com/in/ahmedabdelbary"
+  },
+  "numbers": [
+    { "value": "7+", "label": "years of experience", "note": "2019 – present" },
+    { "value": "12", "label": "microservices", "note": "on the .NET 8/10 platform I own core services for" },
+    { "value": "7", "label": "industrial projects", "note": "running that platform" },
+    { "value": "1,000+", "label": "automated tests", "note": "behind Hemou, my enterprise AI assistant" }
+  ],
+  "experience": [
+    {
+      "period": "Now",
+      "organisation": "JGC Corporation",
+      "role": "Senior Software Engineer · via FRBIM Limited",
+      "body": "Own core services on a 12-microservice .NET 8/10 industrial construction & handover platform deployed across 7 industrial projects.",
+      "stats": [
+        { "value": "20+", "label": "test projects" },
+        { "value": "74+", "label": "Helm/K8s changes" },
+        { "value": "50+", "label": "cross-module PR reviews" }
+      ],
+      "note": "AI coding governance via AGENTS.md & Copilot instructions",
+      "tags": ["RabbitMQ", "SQL Server", "EF Core 8", "OData", "Autodesk APS/Forge", "Kubernetes/Helm"]
+    },
+    {
+      "period": "2023 – 2026",
+      "organisation": "Kreator",
+      "role": "Freelance Lead .NET Engineer",
+      "body": "Took the cloud backend from zero to production on AWS Elastic Beanstalk & S3, with Autodesk Design Automation, SignalR real-time engine logs and GitHub Actions CI/CD. Upgraded it to .NET 10.",
+      "tags": ["AWS Elastic Beanstalk", "S3", "Autodesk Design Automation", "SignalR", "GitHub Actions", ".NET 10"]
+    },
+    {
+      "period": "2022 – 2023",
+      "organisation": "MODS",
+      "role": "via FRBIM Limited",
+      "body": "Autodesk Forge/APS 3D viewer and PDF markup pipelines.",
+      "tags": [".NET Core", "Hangfire", "Azure Blob/SFTP", "Autodesk Forge/APS"]
+    }
+  ],
+  "community": {
+    "title": "Teaching & speaking",
+    "items": [
+      "Part-time volunteer instructor at ITI Egypt: BIM II and Navisworks API automation, 2022 – present",
+      "Speaker at Autodesk Elite Gathering (2021, 2023) and Egypt BIM Day (2019, 2022)",
+      "Autodesk Certified Professional & Instructor"
+    ],
+    "link": {
+      "label": "Course code: ITINavisworksApi2022",
+      "url": "https://github.com/AhmedAbdElbary/ITINavisworksApi2022",
+      "description": "Navisworks 2022 C# API training add-ins from my ITI course: Add-Ins tab and context-menu commands, dock panels, and document & model manipulation."
+    }
+  },
+  "projects": [
+    {
+      "name": "Hemou",
+      "category": "Enterprise AI assistant",
+      "visibility": "Private R&D",
+      "body": "Self-hostable modular monolith with full DDD & Clean Architecture: Hybrid RAG & GraphRAG, Roslyn + Tree-sitter code parsing, RBAC-scoped tool execution with human-in-the-loop approvals, OpenTelemetry, GDPR DSR, and 1,000+ automated tests.",
+      "tags": [".NET 10", "Angular 21", "PostgreSQL", "pgvector"]
+    },
+    {
+      "name": "saveIt",
+      "category": "Cutting-stock optimization platform",
+      "visibility": "Private R&D",
+      "body": "Clean/DDD optimization platform with exact 0.01\u00a0mm scaled-integer domain modeling and durable background job execution.",
+      "tags": [".NET 10", "Blazor", "Carbon Design System"]
+    },
+    {
+      "name": "copilot-ticket-toolkit",
+      "category": "MCP workflow toolkit",
+      "visibility": "Private R&D",
+      "body": "Deterministic ticket-to-PR workflow and multi-model review/debate toolkit with a live web UI monitor.",
+      "tags": ["Node.js", "MCP SDK"]
+    },
+    {
+      "name": "SudokuBreaker",
+      "category": "Puzzle solver",
+      "visibility": "Public",
+      "body": "Clean Architecture / DDD Web API + Blazor WebAssembly puzzle solver with ImageSharp screenshot grid/color detection, pluggable solver algorithms, and an animated learning mode.",
+      "tags": [".NET 10", "Blazor WebAssembly", "ImageSharp"],
+      "link": {
+        "label": "View repository",
+        "url": "https://github.com/AhmedAbdElbary/SudokuBreaker"
+      }
+    }
+  ],
+  "stack": [
+    {
+      "area": "Backend & architecture",
+      "tools": ["C#", ".NET 8/10", "ASP.NET Core", "EF Core", "Clean Architecture", "DDD", "RabbitMQ", "SignalR", "Hangfire", "OData", "SSE"]
+    },
+    {
+      "area": "AI & agentic systems",
+      "tools": ["Microsoft.Extensions.AI", "Semantic Kernel", "Hybrid RAG & GraphRAG", "PostgreSQL + pgvector", "ONNX Runtime", "MCP", "Roslyn", "Tree-sitter", "OpenTelemetry"]
+    },
+    {
+      "area": "Frontend & 3D/CAD",
+      "tools": ["Angular 21", "Blazor", "Vue.js", "TypeScript", "Three.js", "Autodesk APS / Forge (Viewer, Design Automation)", "Revit & Navisworks APIs"]
+    },
+    {
+      "area": "Data, cloud & DevOps",
+      "tools": ["SQL Server", "PostgreSQL", "SQLite", "Kubernetes", "Helm", "Docker", "AWS (Elastic Beanstalk, S3)", "Azure (DevOps, Blob, Front Door)", "GitHub Actions", "SonarQube"]
+    },
+    {
+      "area": "Testing & security",
+      "tools": ["xUnit", "Testcontainers", "NetArchTest", "Playwright", "Vitest", "JWT/RBAC", "SSRF & PII egress protection"]
+    }
+  ]
+}
