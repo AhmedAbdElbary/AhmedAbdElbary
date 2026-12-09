@@ -1,0 +1,13 @@
+{
+  "name": "ahmedabdelbary-profile",
+  "private": true,
+  "type": "module",
+  "description": "Builds the profile README and its Carbon-style SVG cards from profile.json.",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "opentype.js": "2.0.0"
+  }
+}
