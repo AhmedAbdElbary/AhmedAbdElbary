@@ -13,7 +13,7 @@
 
 <table align="center">
   <tr>
-    <td align="center"><b>7+ years of experience</b><br><sub>2019 – present</sub></td>
+    <td align="center"><b>8+ years of software development</b><br><sub>2018 – present</sub></td>
     <td align="center"><b>12 microservices</b><br><sub>on the .NET 8/10 platform I&nbsp;own core services&nbsp;for</sub></td>
   </tr>
   <tr>
@@ -29,7 +29,9 @@
     <td>
       <b>JGC Corporation</b>&nbsp;· Now<br>
       <i>Senior Software Engineer&nbsp;· via&nbsp;FRBIM&nbsp;Limited</i><br>
-      Own core services on a <b>12-&#8288;microservice</b> .NET&nbsp;8/10 industrial construction &amp; handover platform deployed across <b>7&nbsp;industrial&nbsp;projects</b>.<br>
+      Own core services on a <b>12-&#8288;microservice</b> .NET&nbsp;8/10 construction and handover platform deployed and used across <b>seven industrial projects</b>.<br>
+      <b>Software Development Life Cycle (SDLC):</b> Design APIs, write integration tests and review code. Coordinated changes to the web UI, piping API, database and PDF service to deliver inspection reports.<br>
+      <b>Cloud &amp; DevOps:</b> Maintain Azure DevOps CI/CD pipelines. Tuned Kubernetes memory and ingress limits with Helm to prevent out-of-memory failures on large drawings and resolve HTTP 413 upload errors.<br>
       <code>RabbitMQ</code> <code>SQL&nbsp;Server</code> <code>EF&nbsp;Core&nbsp;8</code> <code>OData</code> <code>Autodesk&nbsp;APS/&#8288;Forge</code> <code>Kubernetes/&#8288;Helm</code><br>
       <sub>20+&nbsp;test projects&nbsp;· 74+&nbsp;Helm/K8s changes&nbsp;· 50+&nbsp;cross-&#8288;module PR reviews&nbsp;· AI coding governance via AGENTS.md &amp; Copilot&nbsp;instructions</sub>
     </td>
@@ -38,7 +40,9 @@
     <td>
       <b>Kreator</b>&nbsp;· 2023 – 2026<br>
       <i>Freelance Lead .NET Engineer</i><br>
-      Took the cloud backend from <b>zero&nbsp;to&nbsp;production</b> on AWS Elastic Beanstalk &amp; S3, with Autodesk Design Automation, SignalR real-time engine logs and GitHub Actions CI/CD. Upgraded it to .NET&nbsp;10.<br>
+      Took the cloud backend from <b>zero&nbsp;to&nbsp;production</b> on AWS Elastic Beanstalk &amp; S3, with Autodesk Design Automation and live engine logs over SignalR. Upgraded it to .NET&nbsp;10.<br>
+      <b>CI/CD:</b> Split the GitHub Actions pipeline into separate build and deploy jobs and tuned post-deployment health checks on AWS Elastic Beanstalk.<br>
+      <b>Application security:</b> Required authentication for the Hangfire dashboard, sanitized file uploads and resolved security audit findings.<br>
       <code>AWS&nbsp;Elastic&nbsp;Beanstalk</code> <code>S3</code> <code>Autodesk&nbsp;Design&nbsp;Automation</code> <code>SignalR</code> <code>GitHub&nbsp;Actions</code> <code>.NET&nbsp;10</code>
     </td>
   </tr>
@@ -121,13 +125,13 @@
   <tr>
     <td>
       <b>Data, cloud &amp; DevOps</b><br>
-      SQL Server, PostgreSQL, SQLite, Kubernetes, Helm, Docker, AWS (Elastic Beanstalk, S3), Azure (DevOps, Blob, Front Door), GitHub Actions,&nbsp;SonarQube
+      SQL Server, PostgreSQL, SQLite, Kubernetes, Helm, Docker, AWS (Elastic Beanstalk, S3), Azure Blob Storage and Front Door, CI/CD with Azure DevOps and GitHub&nbsp;Actions
     </td>
   </tr>
   <tr>
     <td>
-      <b>Testing &amp; security</b><br>
-      xUnit, Testcontainers, NetArchTest, Playwright, Vitest, JWT/RBAC, SSRF &amp; PII egress&nbsp;protection
+      <b>Testing, code quality &amp; security</b><br>
+      xUnit, Testcontainers, NetArchTest, Playwright, Vitest, SonarQube, JWT authentication, policy-based authorization, RBAC, SSRF protection and PII&nbsp;redaction
     </td>
   </tr>
 </table>
