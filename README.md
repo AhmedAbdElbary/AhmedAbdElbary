@@ -18,7 +18,7 @@
   </tr>
   <tr>
     <td align="center"><b>7 industrial projects</b><br><sub>running that&nbsp;platform</sub></td>
-    <td align="center"><b>1,000+ automated tests</b><br><sub>behind Hemou, my&nbsp;enterprise AI&nbsp;assistant</sub></td>
+    <td align="center"><b>1,000+ automated tests</b><br><sub>in Hemou, my&nbsp;personal AI&nbsp;project</sub></td>
   </tr>
 </table>
 
@@ -29,11 +29,17 @@
     <td>
       <b>JGC Corporation</b>&nbsp;· Now<br>
       <i>Senior Software Engineer&nbsp;· via&nbsp;FRBIM&nbsp;Limited</i><br>
-      Own core services on a <b>12-&#8288;microservice</b> .NET&nbsp;8/10 construction and handover platform deployed and used across <b>seven industrial projects</b>.<br>
-      <b>Software Development Life Cycle (SDLC):</b> Design APIs, write integration tests and review code. Coordinated changes to the web UI, piping API, database and PDF service to deliver inspection reports.<br>
-      <b>Cloud &amp; DevOps:</b> Maintain Azure DevOps CI/CD pipelines. Tuned Kubernetes memory and ingress limits with Helm to prevent out-of-memory failures on large drawings and resolve HTTP 413 upload errors.<br>
+      Develop and maintain a construction, inspection and handover platform built on <b>12 .NET microservices</b>, deployed and used across <b>seven industrial projects</b>.
+      <ul>
+        <li><b>SDLC &amp; technical leadership:</b> Manage the full software development life cycle from technical design through deployment and production support. Conduct pull request reviews, mentor engineers and enforce coding standards.</li>
+        <li><b>System design &amp; architecture:</b> Define service boundaries with Domain-Driven Design (DDD), connect services with Event-Driven Design (EDD) and separate reads from writes with Command Query Responsibility Segregation (CQRS). Use Test-Driven Development (TDD) to guide implementation.</li>
+        <li><b>Full-stack delivery:</b> Build backend services and REST APIs with C# and ASP.NET Core. Deliver features from the database to the UI with Razor Pages, Vue.js and DevExtreme.</li>
+        <li><b>Database management &amp; performance:</b> Manage SQL Server migrations and tune complex queries to reduce API response times. Move data access from controllers into services and repositories, batching EF Core reads and writes to eliminate N+1 queries and per-row saves.</li>
+        <li><b>Cloud &amp; DevOps:</b> Maintain Azure DevOps CI/CD pipelines, configure Kubernetes deployments with Helm and troubleshoot production issues across services and infrastructure.</li>
+        <li><b>Quality &amp; security:</b> Automate unit and integration testing with xUnit and Testcontainers. Secure APIs with JWT authentication and policy-based authorization.</li>
+      </ul>
       <code>RabbitMQ</code> <code>SQL&nbsp;Server</code> <code>EF&nbsp;Core&nbsp;8</code> <code>OData</code> <code>Autodesk&nbsp;APS/&#8288;Forge</code> <code>Kubernetes/&#8288;Helm</code><br>
-      <sub>20+&nbsp;test projects&nbsp;· 74+&nbsp;Helm/K8s changes&nbsp;· 50+&nbsp;cross-&#8288;module PR reviews&nbsp;· AI coding governance via AGENTS.md &amp; Copilot&nbsp;instructions</sub>
+      <sub>20+&nbsp;test projects&nbsp;· 74&nbsp;Helm/Kubernetes configuration changes</sub>
     </td>
   </tr>
   <tr>
@@ -61,7 +67,7 @@
 <table>
   <tr>
     <td>
-      <b>Hemou</b>&nbsp;· Private&nbsp;R&amp;D<br>
+      <b>Hemou</b>&nbsp;· Personal project&nbsp;· Private&nbsp;R&amp;D<br>
       <i>Enterprise AI assistant</i><br>
       Self-hostable modular monolith with full DDD &amp; Clean Architecture: Hybrid RAG &amp; GraphRAG, Roslyn + Tree-sitter code parsing, RBAC-scoped tool execution with human-in-the-loop approvals, OpenTelemetry, GDPR DSR, and <b>1,000+&nbsp;automated&nbsp;tests</b>.<br>
       <code>.NET&nbsp;10</code> <code>Angular&nbsp;21</code> <code>PostgreSQL</code> <code>pgvector</code>
