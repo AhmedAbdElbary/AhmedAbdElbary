@@ -13,8 +13,8 @@
 
 <table align="center">
   <tr>
-    <td align="center"><b>8+ years of software development</b><br><sub>2018 – present</sub></td>
-    <td align="center"><b>12 microservices</b><br><sub>on the .NET 8/10 platform I&nbsp;own core services&nbsp;for</sub></td>
+    <td align="center"><b>8+ years of experience</b><br><sub>in software&nbsp;engineering</sub></td>
+    <td align="center"><b>12 microservices</b><br><sub>on the .NET platform I&nbsp;own core services&nbsp;for</sub></td>
   </tr>
   <tr>
     <td align="center"><b>7 industrial projects</b><br><sub>running that&nbsp;platform</sub></td>
@@ -27,16 +27,16 @@
 <table>
   <tr>
     <td>
-      <b>JGC Corporation</b>&nbsp;· Now<br>
-      <i>Senior Software Engineer&nbsp;· via&nbsp;FRBIM&nbsp;Limited</i><br>
-      Develop and maintain a construction, inspection and handover platform built on <b>12 .NET microservices</b>, deployed and used across <b>seven industrial projects</b>.
+      <b><a href="https://www.jgc.com/en/">JGC Corporation</a></b>&nbsp;· Now<br>
+      <i>Senior Software Engineer</i><br>
+      Develop and maintain a construction, inspection and handover platform with <b>12 .NET microservices</b> and Razor Pages and Vue.js web interfaces, deployed and used across <b>seven industrial projects</b>.
       <ul>
-        <li><b>SDLC &amp; technical leadership:</b> Manage the full software development life cycle from technical design through deployment and production support. Conduct pull request reviews, mentor engineers and enforce coding standards.</li>
-        <li><b>System design &amp; architecture:</b> Define service boundaries with Domain-Driven Design (DDD), connect services with Event-Driven Design (EDD) and separate reads from writes with Command Query Responsibility Segregation (CQRS). Use Test-Driven Development (TDD) to guide implementation.</li>
-        <li><b>Full-stack delivery:</b> Build backend services and REST APIs with C# and ASP.NET Core. Deliver features from the database to the UI with Razor Pages, Vue.js and DevExtreme.</li>
-        <li><b>Database management &amp; performance:</b> Manage SQL Server migrations and tune complex queries to reduce API response times. Move data access from controllers into services and repositories, batching EF Core reads and writes to eliminate N+1 queries and per-row saves.</li>
-        <li><b>Cloud &amp; DevOps:</b> Maintain Azure DevOps CI/CD pipelines, configure Kubernetes deployments with Helm and troubleshoot production issues across services and infrastructure.</li>
-        <li><b>Quality &amp; security:</b> Automate unit and integration testing with xUnit and Testcontainers. Secure APIs with JWT authentication and policy-based authorization.</li>
+        <li><b>SDLC &amp; leadership:</b> Manage the full software development life cycle (SDLC), from technical design to production support. Lead architecture design and guide other developers through pull request reviews, mentoring and coding standards.</li>
+        <li><b>System design &amp; architecture:</b> Architect .NET microservices using Domain-Driven Design (DDD), Event-Driven Design (EDD) and Command Query Responsibility Segregation (CQRS), with RabbitMQ messaging. Define service boundaries and REST API contracts, and apply Test-Driven Development (TDD) with xUnit and Testcontainers.</li>
+        <li><b>AI-assisted engineering:</b> Set standards for AI-assisted coding with Claude Code and GitHub Copilot, and teach .NET engineers to use Semantic Kernel and MCP.</li>
+        <li><b>CI/CD &amp; infrastructure:</b> Maintain Azure DevOps CI/CD pipelines and manage Kubernetes infrastructure as code (IaC) with Helm charts. Coordinate releases across services and resolve production issues in APIs, databases and infrastructure.</li>
+        <li><b>Performance &amp; refactoring:</b> Optimize SQL Server queries and EF Core data access, eliminating N+1 queries and per-row saves to reduce API response times. Refactor controller logic into services and repositories.</li>
+        <li><b>Security:</b> Secure APIs with JWT authentication and policy-based authorization, and fix vulnerabilities such as stored XSS and broken access control.</li>
       </ul>
       <code>RabbitMQ</code> <code>SQL&nbsp;Server</code> <code>EF&nbsp;Core&nbsp;8</code> <code>OData</code> <code>Autodesk&nbsp;APS/&#8288;Forge</code> <code>Kubernetes/&#8288;Helm</code><br>
       <sub>20+&nbsp;test projects&nbsp;· 74&nbsp;Helm/Kubernetes configuration changes</sub>
@@ -44,41 +44,41 @@
   </tr>
   <tr>
     <td>
-      <b>Kreator</b>&nbsp;· 2023 – 2026<br>
+      <b><a href="https://kreator.app/">Kreator</a></b>&nbsp;· 2023 – 2026<br>
       <i>Freelance Lead .NET Engineer</i><br>
-      Took the cloud backend from <b>zero&nbsp;to&nbsp;production</b> on AWS Elastic Beanstalk &amp; S3, with Autodesk Design Automation and live engine logs over SignalR. Upgraded it to .NET&nbsp;10.<br>
+      Took the cloud backend from <b>zero&nbsp;to&nbsp;production</b> on AWS Elastic Beanstalk &amp; S3, with Autodesk Design Automation and live engine logs over SignalR.<br>
       <b>CI/CD:</b> Split the GitHub Actions pipeline into separate build and deploy jobs and tuned post-deployment health checks on AWS Elastic Beanstalk.<br>
       <b>Application security:</b> Required authentication for the Hangfire dashboard, sanitized file uploads and resolved security audit findings.<br>
-      <code>AWS&nbsp;Elastic&nbsp;Beanstalk</code> <code>S3</code> <code>Autodesk&nbsp;Design&nbsp;Automation</code> <code>SignalR</code> <code>GitHub&nbsp;Actions</code> <code>.NET&nbsp;10</code>
+      <code>AWS&nbsp;Elastic&nbsp;Beanstalk</code> <code>S3</code> <code>Autodesk&nbsp;Design&nbsp;Automation</code> <code>SignalR</code> <code>GitHub&nbsp;Actions</code> <code>.NET</code>
     </td>
   </tr>
   <tr>
     <td>
-      <b>MODS</b>&nbsp;· 2022 – 2023<br>
-      <i>via FRBIM Limited</i><br>
+      <b><a href="https://www.mods.solutions/">MODS</a></b>&nbsp;· 2022 – 2023<br>
+      <i>.NET Full-Stack Developer</i><br>
       Autodesk Forge/APS 3D viewer and PDF markup&nbsp;pipelines.<br>
       <code>.NET&nbsp;Core</code> <code>Hangfire</code> <code>Azure&nbsp;Blob/&#8288;SFTP</code> <code>Autodesk&nbsp;Forge/&#8288;APS</code>
     </td>
   </tr>
 </table>
 
-## Projects
+## Personal projects
 
 <table>
   <tr>
     <td>
-      <b>Hemou</b>&nbsp;· Personal project&nbsp;· Private&nbsp;R&amp;D<br>
+      <b><a href="https://github.com/AhmedAbdElbary/Hemou">Hemou</a></b>&nbsp;· Public<br>
       <i>Enterprise AI assistant</i><br>
       Self-hostable modular monolith with full DDD &amp; Clean Architecture: Hybrid RAG &amp; GraphRAG, Roslyn + Tree-sitter code parsing, RBAC-scoped tool execution with human-in-the-loop approvals, OpenTelemetry, GDPR DSR, and <b>1,000+&nbsp;automated&nbsp;tests</b>.<br>
-      <code>.NET&nbsp;10</code> <code>Angular&nbsp;21</code> <code>PostgreSQL</code> <code>pgvector</code>
+      <code>.NET</code> <code>Angular&nbsp;21</code> <code>PostgreSQL</code> <code>pgvector</code>
     </td>
   </tr>
   <tr>
     <td>
-      <b>saveIt</b>&nbsp;· Private&nbsp;R&amp;D<br>
+      <b><a href="https://github.com/AhmedAbdElbary/saveIt">saveIt</a></b>&nbsp;· Public<br>
       <i>Cutting-stock optimization platform</i><br>
       Clean/DDD optimization platform with exact <b>0.01&nbsp;mm</b> scaled-integer domain modeling and durable background job&nbsp;execution.<br>
-      <code>.NET&nbsp;10</code> <code>Blazor</code> <code>Carbon&nbsp;Design&nbsp;System</code>
+      <code>.NET</code> <code>Blazor</code> <code>Carbon&nbsp;Design&nbsp;System</code>
     </td>
   </tr>
   <tr>
@@ -94,7 +94,7 @@
       <b><a href="https://github.com/AhmedAbdElbary/SudokuBreaker">SudokuBreaker</a></b>&nbsp;· Public&nbsp;· <a href="https://ahmedabdelbary.github.io/SudokuBreaker/">Live&nbsp;demo</a><br>
       <i>Puzzle solver</i><br>
       Clean Architecture / DDD Web API + Blazor WebAssembly puzzle solver with ImageSharp screenshot grid/color detection, pluggable solver algorithms, and an animated learning&nbsp;mode.<br>
-      <code>.NET&nbsp;10</code> <code>Blazor&nbsp;WebAssembly</code> <code>ImageSharp</code>
+      <code>.NET</code> <code>Blazor&nbsp;WebAssembly</code> <code>ImageSharp</code>
     </td>
   </tr>
   <tr>
@@ -113,7 +113,7 @@
   <tr>
     <td>
       <b>Backend &amp; architecture</b><br>
-      C#, .NET 8/10, ASP.NET Core, EF Core, Clean Architecture, DDD, RabbitMQ, SignalR, Hangfire, OData,&nbsp;SSE
+      C#, .NET, ASP.NET Core, EF Core, Clean Architecture, DDD, RabbitMQ, SignalR, Hangfire, OData,&nbsp;SSE
     </td>
   </tr>
   <tr>
@@ -144,6 +144,6 @@
 
 ## Teaching & speaking
 
-- **Part-time volunteer instructor at ITI Egypt:** BIM II and Navisworks API automation, 2022&nbsp;–&#8288;&nbsp;present
-- **Speaker** at Autodesk Elite Gathering (2021,&nbsp;2023) and Egypt BIM Day (2019,&nbsp;2022)
+- **Part-time Software Instructor (volunteer), [ITI Egypt](https://iti.gov.eg/):** AEC software automation, including BIM automation and the Navisworks API, 2022&nbsp;–&#8288;&nbsp;2023
+- **Speaker** at Autodesk Elite Gathering and Egypt BIM Day, including the talk “BIM Automation for Enhancing Workflow”
 - **Autodesk Certified Professional&nbsp;&amp;&nbsp;Instructor**
